@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm files
+.idea/
+
+# OS files
+.DS_Store
+
+# Screenshots (optional)
+screenshots/
